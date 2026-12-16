@@ -1,1 +1,1 @@
-# ai-rreview-detecto
+# ai-review-detecto
